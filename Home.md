@@ -1,1 +1,1 @@
-Welcome to the FNM-Dashboard-Wiki wiki!
+Welcome to the FNM-Dashboard wiki!
