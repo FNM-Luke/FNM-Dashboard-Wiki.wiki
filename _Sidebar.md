@@ -1,4 +1,4 @@
-### [[FNM Dashboard]]
+### [[Home]]
 ### [[1. Admin]]
 ### [[2. General]]
 ### [[3. Operations]]
