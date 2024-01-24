@@ -8,5 +8,6 @@ The FNM Dashboard is a web-based dashboard for all areas of the mill to consolid
 * [[4. Control System]]
 * [[5. Laboratory]]
 * [[6. Environment]]
+* [[7. Cane Supply]]
 
 ![image](https://user-images.githubusercontent.com/120603044/207716286-ebf5f07f-96ab-4f7b-82c7-8f177ec20c4a.png)
